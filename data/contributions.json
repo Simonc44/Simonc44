@@ -1,17 +1,17 @@
 {
   "username": "Simonc44",
-  "generated_at": "2026-12-31T14:34:13Z",
+  "generated_at": "2027-01-01T14:58:48Z",
   "range": {
     "start": "2025-12-28",
-    "end": "2026-12-31"
+    "end": "2027-01-01"
   },
-  "total_contributions": 1476,
-  "active_days": 194,
+  "total_contributions": 1477,
+  "active_days": 195,
   "avg_per_active_day": 7.6,
   "current_streak": {
-    "length": 16,
+    "length": 17,
     "start": "2026-12-15",
-    "end": "2026-12-30"
+    "end": "2026-12-31"
   },
   "longest_streak": {
     "length": 157,
@@ -73,7 +73,11 @@
     },
     {
       "month": "2026-12",
-      "total": 262
+      "total": 263
+    },
+    {
+      "month": "2027-01",
+      "total": 0
     }
   ],
   "days": [
@@ -1551,6 +1555,10 @@
     },
     {
       "date": "2026-12-31",
+      "count": 1
+    },
+    {
+      "date": "2027-01-01",
       "count": 0
     }
   ]
